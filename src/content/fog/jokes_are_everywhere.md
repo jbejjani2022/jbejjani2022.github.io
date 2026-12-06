@@ -17,10 +17,11 @@ like bitter honey
 pour
 haha!
 
-The jokes are everywhere and they don't need you
+The jokes are everywhere
+and they don't need you
 they tell themselves to each other
-poking logs in god's campfire
-and laugh without us, mostly,
+poking logs in God's campfire
+and laugh without us, mostly
 loud as shadows
 —to stretch awake and see them
 is to shiver
@@ -44,13 +45,15 @@ your big boots of yours,
 lest the gusty winds remind your blue bones to bounce
 your teeth to play piano purple
 your chest to thrum chords icy red
+to the dancing of your soul
 
-Shiver shiver hard enough shiver in those gusty winds
-and laughing with gusto you might as well be
-...so please, put on your scarf, good sir,
+Shiver shiver hard enough shiver shake shudder in those gusty winds
+and laughing with bottom belly gusto you might as well be
+...so I beg you, put on your scarf, good sir,
 your hat,
 your muffs,
 your big boots of yours so big,
 lest the laughter kills you...
-But you must know, good sir, (and it's no joke)
-it's your damned seriousness chills you!
+but you must know, good sir,
+(and it's no joke)
+—it's your damned seriousness chills you!
