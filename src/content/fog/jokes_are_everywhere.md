@@ -45,7 +45,7 @@ your big boots of yours,
 lest the gusty winds remind your blue bones to bounce
 your teeth to play piano purple
 your chest to thrum chords icy red
-to the dancing of your soul
+to your soul's forgotten dancing
 
 Shiver shiver hard enough shiver shake shudder in those gusty winds
 and laughing with bottom belly gusto you might as well be
