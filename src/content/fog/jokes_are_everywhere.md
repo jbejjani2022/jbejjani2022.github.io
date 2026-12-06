@@ -1,5 +1,5 @@
 ---
-title: "Shiver"
+title: "Shiver good sir"
 date: 2026-12-05
 type: poem
 ---
@@ -22,15 +22,15 @@ they tell themselves to each other
 poking logs in god's campfire
 and laugh without us, mostly,
 loud as shadows
-—to stumble awake and see them
+—to stretch awake and see them
 is to shiver
 all of a sudden
 in horrific delight
 
-Things are super mega funny so extremely so
+And so things are super mega funny so extremely so
 that we dress up as serious, and stern
-well-costumed, warm.
-The tale goes:
+warmly well-costumed...
+the tale goes:
 
 Put on your scarf, good sir,
 your hat,
@@ -50,7 +50,7 @@ and laughing with gusto you might as well be
 ...so please, put on your scarf, good sir,
 your hat,
 your muffs,
-your boots of yours so big so big,
+your big boots of yours so big,
 lest the laughter kills you...
 But you must know, good sir, (and it's no joke)
 it's your damned seriousness chills you!
