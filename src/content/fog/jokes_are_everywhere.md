@@ -53,7 +53,7 @@ and laughing with bottom belly gusto you might as well be
 your hat,
 your muffs,
 your big boots of yours so big,
-lest the laughter kills you...
+lest the laughter kill you...
 but you must know, good sir,
 (and it's no joke)
 —it's your damned seriousness chills you!
