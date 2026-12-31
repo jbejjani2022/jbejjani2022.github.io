@@ -18,20 +18,20 @@ pour
 haha!
 
 The jokes are everywhere
-and they don't need you
-They tell themselves to each other
+and don't need you
+they tell themselves to each other
 poking logs in God's campfire
 and laugh without us, mostly
-—to stretch awake and see them
-is to shiver all of a
-sudden
+To stretch awake and see them
+is to shiver
+all of a sudden
 in horrific delight
 
 And so things are super mega funny so extremely so
 that we dress up as serious
 and stern
-warmly well-costumed.
-The tale goes:
+warmly well-costumed
+the tale goes:
 
 Put on your scarf, Good Sir,
 your hat,
@@ -47,9 +47,9 @@ your chest to thrum chords icy red
 to your soul's forgotten dancing!
 
 Shiver shiver hard enough
-shiver shake shudder in the winds so gusty
-and laughing with bottom belly gusto you might as well be.
-So I beg you:
+shiver shake shudder in those winds so gusty
+and laughing with bottom belly gusto you might as well be
+so I beg you:
 
 Put on your scarf, Good Sir,
 your hat,
@@ -59,4 +59,4 @@ lest the laughter kill you
 
 But you must know, Good Sir,
 (and it's no joke)
-—it's your damned seriousness chills you!
+it's your damned seriousness chills you!
